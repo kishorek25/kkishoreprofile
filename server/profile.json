@@ -1,0 +1,22 @@
+{
+  "hero": {
+    "name": "Kishore",
+    "tagline": "B.Tech Artificial Intelligence and Data Science",
+    "welcomeMessage": "Welcome to my portfolio! I'm passionate about technology and innovation.",
+    "description": "I am passionate about software development and enjoy exploring how applications are designed, built, and scaled.",
+    "profilePhoto": null
+  },
+  "education": [
+    { "id": "1", "level": "10th Standard", "institution": "Oxford Matric Higher Secondary School", "year": "2021-22", "marks": "439/500", "percentage": "87.8%" },
+    { "id": "2", "level": "11th Standard", "institution": "Oxford Matric Higher Secondary School", "year": "2022-23", "marks": "501/600", "percentage": "83.5%" },
+    { "id": "3", "level": "12th Standard", "institution": "Oxford Matric Higher Secondary School", "year": "2023-24", "marks": "536/600", "percentage": "89.3%" },
+    { "id": "4", "level": "B.Tech (Pursuing - II Year)", "institution": "Saranathan College of Engineering", "year": "2024-2028", "marks": "CGPA: 8.86", "percentage": "8.86" }
+  ],
+  "skills": [ { "id": "1", "name": "Python", "level": "Basics" }, { "id": "2", "name": "Java Programming", "level": "Advanced" }, { "id": "3", "name": "C Programming", "level": "Basics" }, { "id": "4", "name": "Web Development", "level": "Intermediate" } ],
+  "languages": [ { "id": "1", "name": "Tamil", "proficiency": "Native" }, { "id": "2", "name": "English", "proficiency": "Fluent" }, { "id": "3", "name": "Japanese", "proficiency": "Studying" } ],
+  "projects": [ { "id": "1", "category": "Web Development", "name": "Smart Hostel Management", "tech": "MySQL Based" }, { "id": "2", "category": "Web Development", "name": "Shopping Bill Generator", "tech": "JavaFX" }, { "id": "3", "category": "Web Development", "name": "Unified Educational Interface", "tech": "MySQL, React, Vite" } ],
+  "achievements": [ { "id": "1", "title": "Smart India Hackathon 2025", "description": "Grand Finalist" }, { "id": "2", "title": "Full Stack Development Internship", "description": "Completed at Cognify Company" }, { "id": "3", "title": "Java Programming", "description": "Completed at Elewayte Company" } ],
+  "certificates": [ { "id": "1", "title": "Java Programming - Elewayte", "imageUrl": null }, { "id": "2", "title": "Smart India Hackathon 2025", "imageUrl": null }, { "id": "3", "title": "Screenshot 2025-12-15 183704", "imageUrl": null } ],
+  "about": { "name": "Kishore", "dob": "25 March 2007", "address": "52, Subramaniyar Kovil Street, Adirampattinam, Tamil Nadu - 614701" },
+  "contact": { "email": "kishorekannan1085@gmail.com", "linkedin": "https://www.linkedin.com/in/kishore-2007-k" }
+}
